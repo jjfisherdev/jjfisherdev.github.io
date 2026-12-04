@@ -1,5 +1,5 @@
 Developer website for JJ Fisher LLC (App Store Marketing URL) and the home page of Squeeze: The Estimation Duel.
-- `/`, `/fr/`, `/es/`, `/de/`, `/pt/`, `/it/` and `/nl/`: the Squeeze product page (EN, FR, ES, DE, PT-BR, IT, NL) with schema.org MobileApplication/VideoGame data and an FAQ
+- `/`, `/fr/`, `/es/`, `/de/`, `/pt/`, `/it/`, `/nl/` and `/ja/`: the Squeeze product page (EN, FR, ES, DE, PT-BR, IT, NL, JA) with schema.org MobileApplication/VideoGame data and an FAQ
   written for how people ask (two players on one phone, offline, couples, VS AI, estimation trivia).
 - `/press/`: press kit (fact sheet, descriptions, icon, screenshots).
 - `/app-ads.txt`: AdMob verification. Never remove or edit it without updating AdMob.
