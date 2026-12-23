@@ -64,3 +64,13 @@ table.facts { table-layout: fixed; }
   .hero-shot { max-width: 240px; }
   .shots { grid-template-columns: repeat(2, 1fr); }
 }
+/* pages:start (written by spread_v2/AppStore/site/build_site.py) */
+.q .a { font-size: 22px; font-weight: 900; margin: 10px 0 4px; }
+.src { font-size: 14px; color: var(--ink-soft); }
+.src span { text-transform: uppercase; letter-spacing: .06em; font-size: 12px; font-weight: 700; margin-right: 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px 14px; padding: 0; margin: 0; }
+.links a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; text-decoration: none; font-weight: 700; }
+.note { color: var(--ink-soft); }
+.band { background: var(--ink); color: var(--paper); border-radius: 20px; padding: 22px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; margin: 28px 0 0; }
+.band p { margin: 0; font-size: 19px; font-weight: 800; }
+/* pages:end */
